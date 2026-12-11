@@ -1,17 +1,11 @@
-# WhatsApp Manager 2.0 downloads
+# WhatsApp Manager 2.0 (retired)
 
-Download page: https://gajanand741.github.io/whatsapp-manager-downloads/
+WhatsApp Manager 2.0 has been retired and is no longer offered for download. It will not get further updates,
+including security updates. Its successor is Bulk Sampark: https://app.34-93-37-110.sslip.io/
 
-WhatsApp Manager 2.0 is a Windows desktop app for consent-based WhatsApp messaging:
-contacts, opt-ins, CSV import, templates, campaigns and honest delivery tracking.
+If you still use 2.0: log out of WhatsApp in the app, uninstall it, and delete the folder
+`%APPDATA%\WhatsApp Manager 2.0` (its contacts database is stored there without encryption).
+See https://gajanand741.github.io/whatsapp-manager-downloads/ for the steps.
 
-- Latest installer: see [Releases](https://github.com/gajanand741/whatsapp-manager-downloads/releases/latest)
-- Requires Windows 10 or 11 (64-bit)
-
-The installer is not digitally signed, so Windows may show a "Windows protected your PC" warning.
-Click "More info" and then "Run anyway". You can check the file's SHA-256 checksum on the download page.
-
-Use only with contacts who have opted in, and honor every opt-out.
-
-WhatsApp Manager 2.0 is an independent application. It is not made by, affiliated with, or endorsed by
+WhatsApp Manager 2.0 was an independent application. It was not made by, affiliated with, or endorsed by
 WhatsApp LLC or Meta Platforms, Inc. WhatsApp is a trademark of WhatsApp LLC.
